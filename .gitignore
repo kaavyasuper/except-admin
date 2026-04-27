@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Admin pages - excluded for sharing
+src/pages/staff/Admin*.tsx
